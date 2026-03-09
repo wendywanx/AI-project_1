@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "核销中心",
+  "usingComponents": {
+    "van-button": "@vant/weapp/button/index",
+    "van-cell": "@vant/weapp/cell/index",
+    "van-popup": "@vant/weapp/popup/index",
+    "van-empty": "@vant/weapp/empty/index"
+  }
+}

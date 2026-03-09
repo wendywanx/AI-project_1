@@ -1,0 +1,14 @@
+<view class="container">
+  <van-button type="primary" block bind:click="handleTakePhoto">拍照并识别</van-button>
+
+  <image wx:if="{{photoUrl}}" src="{{photoUrl}}" mode="widthFix" class="preview" />
+
+  <van-cell-group inset>
+    <van-field label="姓名" value="{{form.name}}" data-field="name" bind:change="handleInput" />
+    <van-field label="证件号" value="{{form.idNo}}" data-field="idNo" bind:change="handleInput" />
+    <van-field label="公司" value="{{form.company}}" data-field="company" bind:change="handleInput" />
+    <van-field label="来访事由" value="{{form.reason}}" data-field="reason" bind:change="handleInput" />
+  </van-cell-group>
+
+  <van-button type="info" block custom-style="margin-top: 24rpx" bind:click="handleSubmit">提交登记</van-button>
+</view>

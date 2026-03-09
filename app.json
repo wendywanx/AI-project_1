@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/gate/index",
+    "pages/core/index",
+    "pages/admin/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "安全区域协同管理",
+    "navigationBarBackgroundColor": "#1989fa",
+    "navigationBarTextStyle": "white",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
