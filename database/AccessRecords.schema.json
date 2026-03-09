@@ -1,0 +1,20 @@
+{
+  "collectionName": "AccessRecords",
+  "description": "安全区域出入登记记录",
+  "fields": {
+    "name": "String, 来访人姓名",
+    "idNo": "String, 证件号码",
+    "company": "String, 所属公司",
+    "reason": "String, 来访事由",
+    "photoFileID": "String, 门岗拍照图片 fileID（压缩后上传）",
+    "status": "String, pending|verified",
+    "signatureFileID": "String, 核销签名图片 fileID（压缩后上传）",
+    "createdAt": "Date",
+    "updatedAt": "Date",
+    "verifiedAt": "Date"
+  },
+  "indexes": [
+    "status",
+    "createdAt"
+  ]
+}

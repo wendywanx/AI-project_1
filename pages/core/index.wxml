@@ -1,0 +1,34 @@
+<view class="container">
+  <block wx:if="{{records.length}}">
+    <van-cell
+      wx:for="{{records}}"
+      wx:key="_id"
+      title="{{item.name}}"
+      label="{{item.company}}｜{{item.reason}}"
+      value="去核销"
+      is-link
+      data-id="{{item._id}}"
+      bind:click="openSignPopup"
+    />
+  </block>
+  <van-empty wx:else description="暂无待入人员" />
+
+  <van-popup show="{{showPopup}}" position="bottom" round bind:close="closePopup">
+    <view class="popup-content">
+      <view class="title">请手写签名后确认核销</view>
+      <canvas
+        type="2d"
+        id="signCanvas"
+        canvas-id="signCanvas"
+        class="sign-canvas"
+        disable-scroll="true"
+        bindtouchstart="touchStart"
+        bindtouchmove="touchMove"
+      />
+      <view class="actions">
+        <van-button size="small" plain type="default" bind:click="clearCanvas">重签</van-button>
+        <van-button size="small" type="primary" bind:click="confirmVerify">确认核销</van-button>
+      </view>
+    </view>
+  </van-popup>
+</view>

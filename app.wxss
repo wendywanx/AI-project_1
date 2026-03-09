@@ -1,0 +1,7 @@
+page {
+  background: #f7f8fa;
+}
+
+.container {
+  padding: 24rpx;
+}
